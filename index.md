@@ -9,7 +9,7 @@ I currently work full-time as a slot technician while attending college.
 - Associate degree in Business Administration (in progress)
 - Full-time college student
 
- ## Work Experience
+## Work Experience
 - Slot Technician at Ojibwa Casino
 - Troubleshooting and repairing slot machines
 - Writing reports and communicating with co-workers
