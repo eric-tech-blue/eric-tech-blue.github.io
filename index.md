@@ -1,5 +1,5 @@
 # Eric's College Portfolio
-
+<img src="WIN_20261007_20_58_40_Pro.jpg" alt="Eric's photo" width="250">
 ## About Me 
 My name is Eric, and I am currently attending Keweenaw Bay Ojibwa Community College (KBOCC), where I'm working toward getting my associate degree in Business Administration. 
 I currently work full-time as a slot technician while attending college.
